@@ -37,7 +37,7 @@ function Item(props:Task | Goal) {
           Fecha de vencimiento
         </Card.Text>
         <Card.Text>
-            {props.dueDate}
+            {props.duedate}
         </Card.Text>
         </Card.Body>
         <Card.Body>
