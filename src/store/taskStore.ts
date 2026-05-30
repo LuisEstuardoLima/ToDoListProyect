@@ -1,6 +1,6 @@
 import { create } from 'zustand';
 import { devtools } from 'zustand/middleware';
-import * as taskApi from './API/taskAPI';
+import * as taskApi from './API/taskApi';
 
 export type Task = {
   _id: string;
