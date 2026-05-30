@@ -1,6 +1,6 @@
 import { create } from 'zustand';
 import { devtools } from 'zustand/middleware';
-import * as goalApi from './API/goalAPI.ts';
+import * as goalApi from './API/goalApi.ts';
 
 export type Goal = {
   _id: string;
